@@ -1,0 +1,28 @@
+# Experience timeline, newest first.
+#   dates:        two lines shown in the circle
+#   description:  wrap words in **double asterisks** to highlight them in blue
+#   stack:        shown after "Tech Stacks:"
+- title: Research Intern
+  dates: ["Feb -", "Jul 2023"]
+  description: "**IMT Atlantique**"
+  stack: Go, FastAPI (Python), Angular (TS), Docker, RabbitMQ.
+
+- title: SDET (BE) Intern
+  dates: ["Sep 2021 -", "Feb 2023"]
+  description: "**DANA Indonesia**"
+  stack: Proprietary version of Spring Boot (Java).
+
+- title: Back End Developer Intern
+  dates: ["Jul -", "Sep 2021"]
+  description: "**PT Inspirasi Mandiri Nusantara**"
+  stack: Laravel Lumen, Postman, XAMPP
+
+- title: Web Developer
+  dates: ["May -", "Jul 2021"]
+  description: "Developed **PPDB SMPN Bojonegoro 2021**."
+  stack: Laravel, Bootstrap.
+
+- title: Web Developer
+  dates: ["May", "2021"]
+  description: "Developed website for **ITS Foreign Language Society**."
+  stack: Laravel, Bootstrap, Heroku.

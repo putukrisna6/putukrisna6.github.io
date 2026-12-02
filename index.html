@@ -1,96 +1,24 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <meta 
-      name="description" 
-      content="Hello, my name is Putu Krisna Andyartha and welcome to my profile page. Learn more about me here! I am a student of Sepuluh Nopember Institute of Technology (ITS) majoring in Informatics. I automate software tests, develop various websites, and lead teams."
-    >
-    <title>My Profile Page | Putu Krisna Andyartha</title>
-    <link rel="icon" href="/img/logo-krisna.png">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,400;0,500;0,700;1,100;1,400;1,600&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,600" />
-    <link rel="stylesheet" href="css/bootstrap.min.css" />
-    <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="css/loading.css">
-    <link rel="stylesheet" href="css/animated.css">
-
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
-</head>
-
-<body>
-  <div class="tm-page-container mx-auto">
-    <header class="tm-header text-center">
-      <h1 class="tm-title">Hello, I'm <strong>Krisna</strong></h1>
-      <div class="text-nowrap d-flex justify-content-center align-items-center animated-text no-select blink-text">
-        <div class="caption v-middle text-center">
-            <p class="cd-headline clip">
-                <span class="blc">I </span>
-                <span class="cd-words-wrapper">
-                    <b class="is-visible">develop solutions.</b>
-                    <b>automate tests.</b>
-                    <b>lead teams.</b>
-                    <b>write publications.</b>
-                </span>
-                <span class="blinking">|</span>
-            </p>
-        </div>
-      </div>
-    </header>
-
-    <section class="tm-section">
-      <nav class="tm-nav">
-        <ul>
-            <li class="active">
-                <a href="/"><span class="tm-nav-deco"></span>Intro</a>
-            </li>
-            <li>
-                <a href="/experience/"><span class="tm-nav-deco"></span>Experience</a>
-            </li>
-            <li >
-                <a href="education/"><span class="tm-nav-deco"></span>Education</a>
-            </li>
-            <li>
-                <a href="projects/"><span class="tm-nav-deco"></span>Projects</a>
-            </li>
-            <li >
-                <a href="contact/"><span class="tm-nav-deco"></span>Contact</a>
-            </li>
-        </ul>
-      </nav>
-      <div class="tm-content-container content-shadow">
-        <figure class="mb-0">
-          <img src="img/img-1.png" alt="Image" class="img-fluid tm-img" />
-        </figure>
-        <div class="tm-content">
-          <h2 class="tm-page-title">Welcome to my personal page.</h2>
-          <p class="mb-4">
-            In this page, you can get to know me more. My educational background, my experience, and past projects. 
-          </p>
-          <p>
-            Feel free to browse this page and don't hesitate to <a href="contact/" style="color: #219ebc;">contact me</a> directly!
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <footer class="d-flex justify-content-center align-items-center">
-      <div>Copyright 2022 Putu Krisna Andyartha</div>
-    </footer>
-  </div>
-
-  <div id="preloader"> 
-    <div id="loader"></div>
-  </div> 
-  <script src="js/animated.js"></script>
-  <script src="js/main.js"></script>
-</body>
-
-</html>
+---
+title: My Profile Page
+header_title: "Hello, I'm <strong>Krisna</strong>"
+rotating_prefix: I
+rotating_words:
+  - develop solutions.
+  - automate tests.
+  - lead teams.
+  - write publications.
+extra_css: [animated]
+extra_js: [/js/animated.js]
+---
+<figure class="mb-0">
+  <img src="{{ '/img/img-1.png' | relative_url }}" alt="Image" class="img-fluid tm-img" />
+</figure>
+<div class="tm-content">
+  <h2 class="tm-page-title">Welcome to my personal page.</h2>
+  <p class="mb-4">
+    In this page, you can get to know me more. My educational background, my experience, and past projects.
+  </p>
+  <p>
+    Feel free to browse this page and don't hesitate to <a href="{{ '/contact/' | relative_url }}" class="text-link">contact me</a> directly!
+  </p>
+</div>

@@ -1,0 +1,10 @@
+# Filter buttons on the Projects page, in order.
+# Each project's `category` must match one of these ids. "All" is added automatically.
+- id: laravel
+  label: Laravel
+- id: java
+  label: Java
+- id: php
+  label: PHP
+- id: other
+  label: Others

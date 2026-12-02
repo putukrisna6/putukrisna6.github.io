@@ -1,0 +1,16 @@
+# Contact page. Social buttons are shown two per row, in this order.
+# icon: Font Awesome 4 icon name (https://fontawesome.com/v4/icons/)
+email: putukrisna6@gmail.com
+socials:
+  - name: Facebook
+    icon: fa-facebook
+    url: https://www.facebook.com/putukrisna.andyartha
+  - name: Twitter
+    icon: fa-twitter
+    url: https://twitter.com/notKrisna
+  - name: GitHub
+    icon: fa-github
+    url: https://github.com/putukrisna6
+  - name: LinkedIn
+    icon: fa-linkedin
+    url: https://www.linkedin.com/in/putu-krisna-andyartha/

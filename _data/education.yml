@@ -1,0 +1,34 @@
+# Education entries, newest first.
+#   program:  shown under the school name, followed by the years in orange
+#   details:  one line each; wrap words in **double asterisks** to highlight them in blue
+- school: Sepuluh Nopember Institute of Technology, Indonesia
+  program: Informatics, Master's Degree
+  years: 2023 - 2025
+  details:
+    - Received **full-tuition scholarship**
+
+- school: Sepuluh Nopember Institute of Technology, Indonesia
+  program: Informatics, Bachelor's Degree
+  years: 2019 - 2023
+  details:
+    - GPA **3.84** (Cum Laude)
+    - "Final Project: **Deep Learning Model Integration with Microservices Architecture on Peritoneal Carcinomatosis Detection Case Study**"
+
+- school: Shibaura Institute of Technology, Japan
+  program: Short Program, Non degree
+  years: "2022"
+  details:
+    - Attended **Global Project-Based Learning** on **Mathematical Modelling for SDGs**.
+    - "Final Project: **Message Verification with Digital Signature**"
+
+- school: Asia University, Taiwan
+  program: Summer Program, Non degree
+  years: "2021"
+  details:
+    - Took **Innovation & Decision** and **Web Design**.
+
+- school: SMAN 9 Kota Tangerang Selatan, Indonesia
+  program: Science, High school
+  years: 2016 - 2019
+  details:
+    - "**Best Student** of Batch 2019."

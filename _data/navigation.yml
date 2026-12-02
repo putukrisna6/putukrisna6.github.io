@@ -1,0 +1,11 @@
+# Items in the side menu, in order.
+- title: Intro
+  url: /
+- title: Experience
+  url: /experience/
+- title: Education
+  url: /education/
+- title: Projects
+  url: /projects/
+- title: Contact
+  url: /contact/

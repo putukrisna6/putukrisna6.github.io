@@ -383,19 +383,19 @@ figcaption {
 .center {
 	display: table;
 }
-#social-test {
+.social-test {
 	display: table-cell;
 	vertical-align: middle;
 	text-align: center;
 	font-size: 30px;
 }
-#social-test .social {
+.social-test .social {
 	padding-left: 0px;
 }
-#social-test li {
+.social-test li {
 	display: inline-block;
 }
-#social-test li a {
+.social-test li a {
 	color: rgba(256, 256, 256, 0.6);
 	border-radius: 6px;
 	list-style-type: none;
@@ -410,7 +410,7 @@ figcaption {
 	margin-bottom: 20px;
 	transition: ease .3s;
 }
-#social-test li a:hover {
+.social-test li a:hover {
 	color: #ffffff;
 	background-color: rgba(253, 158, 2, 1);
 
@@ -453,7 +453,7 @@ figcaption {
 	color:black!important;
 }
 
-.all.active, .laravel.active, .java.active, .other.active, .php.active {
+#filter li a.active {
 	font-weight: bold!important;
 }
 
@@ -473,4 +473,14 @@ h3 {
 
 .img-hoverable:hover {
 	transform: scale(1.05);
+}
+
+.text-link {
+	color: #219ebc;
+}
+
+.contact-email {
+	color: #219ebc;
+	font-size: 17px;
+	font-weight: 600;
 }
