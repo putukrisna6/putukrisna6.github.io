@@ -88,7 +88,21 @@ GitHub builds the site itself; there is no build step to run before pushing.
    git push origin main
    ```
 3. GitHub runs the **pages build and deployment** workflow (see the repo's **Actions** tab).
-   The site at <https://putukrisna6.github.io> updates about a minute later.
+   The site at <https://www.putukrisna.com> updates about a minute later.
+
+### Custom domain
+
+The site is also served at <https://www.putukrisna.com> (and `putukrisna.com` redirects to it).
+The `CNAME` file in the repo root tells GitHub Pages which domain to use, so don't delete it.
+DNS for the domain is managed at the domain provider, with these records:
+
+| Type  | Name  | Value                                                                  |
+| ----- | ----- | ---------------------------------------------------------------------- |
+| CNAME | `www` | `putukrisna6.github.io`                                                |
+| A     | `@`   | `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` |
+| AAAA  | `@`   | `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153` |
+
+In **Settings → Pages**, the custom domain should show `www.putukrisna.com` with **Enforce HTTPS** ticked.
 
 If a build fails, the Actions run shows the error (usually a YAML typo, e.g. a missing quote
 or wrong indentation). Running `./serve.sh build` locally shows the same error before you push.
