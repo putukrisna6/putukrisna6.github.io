@@ -1,0 +1,9 @@
+{%- comment -%}
+  A clickable screenshot inside a project page.
+  Usage: {% include project-image.html src="/img/projects/assets/my-project/shot.jpg" alt="Description" %}
+{%- endcomment -%}
+<div>
+  <a href="{{ include.src | relative_url }}" target="_blank">
+    <img src="{{ include.src | relative_url }}" alt="{{ include.alt }}" class="img-thumbnail img-fluid img-hoverable mb-3">
+  </a>
+</div>

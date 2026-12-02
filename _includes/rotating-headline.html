@@ -1,0 +1,13 @@
+<div class="text-nowrap d-flex justify-content-center align-items-center animated-text no-select blink-text">
+  <div class="caption v-middle text-center">
+    <p class="cd-headline clip">
+      <span class="blc">{{ page.rotating_prefix }} </span>
+      <span class="cd-words-wrapper">
+        {%- for word in page.rotating_words %}
+        <b{% if forloop.first %} class="is-visible"{% endif %}>{{ word }}</b>
+        {%- endfor %}
+      </span>
+      <span class="blinking">|</span>
+    </p>
+  </div>
+</div>

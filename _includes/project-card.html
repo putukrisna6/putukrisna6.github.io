@@ -1,0 +1,11 @@
+{%- assign p = include.project -%}
+<div class="col-sm-6 tm-gallery-item post all {{ p.category }}">
+  <figure class="effect-bubba">
+    <img src="{{ p.image | relative_url }}" alt="{{ p.title }}" class="img-fluid" />
+    <figcaption>
+      <h2>{{ p.card.title }} <span>{{ p.card.highlight }}</span></h2>
+      <p>{{ p.card.summary }}</p>
+      <a href="{{ p.redirect_to | default: p.url | relative_url }}">View more</a>
+    </figcaption>
+  </figure>
+</div>

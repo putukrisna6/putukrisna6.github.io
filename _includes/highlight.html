@@ -1,0 +1,13 @@
+{%- comment -%}
+  Renders text, turning **words** into <span class="span-blue">words</span>.
+  Usage: {% include highlight.html text=some.text class="optional extra classes" %}
+{%- endcomment -%}
+{%- assign _parts = include.text | split: "**" -%}
+{%- for _part in _parts -%}
+  {%- assign _odd = forloop.index0 | modulo: 2 -%}
+  {%- if _odd == 1 -%}
+    <span class="span-blue{% if include.class %} {{ include.class }}{% endif %}">{{ _part }}</span>
+  {%- else -%}
+    {{ _part }}
+  {%- endif -%}
+{%- endfor -%}

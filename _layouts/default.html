@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  {% include head.html %}
+</head>
+
+<body>
+  <div class="tm-page-container mx-auto">
+    {% include header.html %}
+
+    <section class="tm-section">
+      {% include nav.html %}
+      <div class="tm-content-container content-shadow">
+        {{ content }}
+      </div>
+    </section>
+
+    {% include footer.html %}
+  </div>
+
+  <div id="preloader">
+    <div id="loader"></div>
+  </div>
+
+  <script src="{{ '/js/main.js' | relative_url }}"></script>
+  {%- for src in page.extra_js %}
+  <script src="{{ src | relative_url }}"></script>
+  {%- endfor %}
+</body>
+
+</html>

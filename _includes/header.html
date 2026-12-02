@@ -1,0 +1,8 @@
+<header class="tm-header text-center">
+  <h1 class="tm-title{% if page.header_uppercase %} text-uppercase{% endif %}">{{ page.header_title }}</h1>
+  {%- if page.rotating_words %}
+  {% include rotating-headline.html %}
+  {%- elsif page.header_subtitle %}
+  <p class="tm-primary-color"><i>{{ page.header_subtitle }}</i></p>
+  {%- endif %}
+</header>

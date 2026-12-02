@@ -1,0 +1,62 @@
+# ---------------------------------------------------------------
+# Site-wide settings. Restart ./serve.sh after editing this file.
+# ---------------------------------------------------------------
+title: Putu Krisna Andyartha
+author: Putu Krisna Andyartha
+copyright_year: 2022
+description: >-
+  Hello, my name is Putu Krisna Andyartha and welcome to my profile page.
+  Learn more about me here! I am a student of Sepuluh Nopember Institute of
+  Technology (ITS) majoring in Informatics. I automate software tests, develop
+  various websites, and lead teams.
+
+repository: putukrisna6/putukrisna6.github.io
+
+# ---------------------------------------------------------------
+# Projects: one Markdown file per project in _projects/
+# ---------------------------------------------------------------
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name.html
+
+defaults:
+  # Every page uses the shared layout in _layouts/default.html
+  - scope:
+      path: ""
+    values:
+      layout: default
+  # Project pages and the golang-api demo pages share the "My Projects" header
+  - scope:
+      type: projects
+    values:
+      layout: project
+      title_prefix: My Projects
+      header_title: My <strong>Projects</strong>
+      header_subtitle: See what I have made.
+      header_uppercase: true
+      fontawesome: kit
+  - scope:
+      path: projects/golang-api
+    values:
+      title_prefix: My Projects
+      header_title: My <strong>Projects</strong>
+      header_subtitle: See what I have made.
+      header_uppercase: true
+      fontawesome: kit
+
+plugins:
+  - jekyll-redirect-from
+
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - serve.sh
+  - vendor
+  - .jekyll-cache
+
+# Keep straight quotes/apostrophes in Markdown (don't convert ' to ’).
+kramdown:
+  smart_quotes: ["apos", "apos", "quot", "quot"]

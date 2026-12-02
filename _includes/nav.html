@@ -1,0 +1,9 @@
+<nav class="tm-nav">
+  <ul>
+    {%- for item in site.data.navigation %}
+    <li{% if page.url == item.url %} class="active"{% endif %}>
+      <a href="{{ item.url | relative_url }}"><span class="tm-nav-deco"></span>{{ item.title }}</a>
+    </li>
+    {%- endfor %}
+  </ul>
+</nav>

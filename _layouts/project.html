@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<div class="tm-content tm-content-2">
+  <div class="container-fluid">
+    <h2 class="tm-page-title mb-3">{{ page.heading | default: page.title }}</h2>
+    {%- if page.tagline %}
+    <p class="span-yellow font-italic">
+      {{ page.tagline | strip }}
+      {%- if page.link %}
+      <a class="project-link" target="_blank" href="{{ page.link }}">Link</a>
+      {%- endif %}
+    </p>
+    {%- endif %}
+    {% for icon in page.stack %}<span><i class="{{ icon }} pr-stack"></i></span>{% endfor %}
+    <hr>
+    {{ content }}
+  </div>
+</div>
